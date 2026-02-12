@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Productive Extension",
+  "version": "1.0",
+  "description": "Track productivity and block distracting sites",
+  "permissions": ["tabs", "storage", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
