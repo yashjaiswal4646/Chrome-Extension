@@ -120,4 +120,6 @@ Enable/disable sync
 
 
 # Output
+<img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/cb3e5f63-0abe-4ba5-8373-ba0c46a3f2ad" />
+<img width="817" height="813" alt="image" src="https://github.com/user-attachments/assets/3ac9f802-af4a-4ff3-9d87-2b3cd9420d45" />
 
